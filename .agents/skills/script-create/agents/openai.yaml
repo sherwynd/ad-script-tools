@@ -1,0 +1,4 @@
+interface:
+  display_name: "Script Create"
+  short_description: "Write research-backed social video ad scripts"
+  default_prompt: "Use $script-create to turn my brief into a filmable ad."

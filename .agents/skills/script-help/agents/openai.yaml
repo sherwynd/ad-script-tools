@@ -1,0 +1,4 @@
+interface:
+  display_name: "Script Help"
+  short_description: "Get a quick start with video ad scripts"
+  default_prompt: "Use $script-help to show me how to get started."
