@@ -1,6 +1,42 @@
-# 广告脚本工具
-Mac / Linux：解压整个文件夹，在终端进入该文件夹，运行 `bash start.command`。Mac 也可以双击 start.command。输入 /script-help 查看中文例子。输入 /script-create 打开新的 Codex 创作对话。创建需要本机已安装并登录的 Codex CLI。启动器内的帮助可以离线使用。
+# Ad Script Tools / 广告脚本工具
 
-已使用 Codex 的团队也可以直接用 Codex 打开解压后的整个文件夹。输入 $script-help 或 $script-create。请保留隐藏的 .agents 文件夹，里面包含两个完整技能。如果要接着修改，在同一个 Codex 对话里输入修改要求。
+Two AI agent skills for planning and writing filmable social video ads:
 
-视频引用取决于可访问的公开帖子。创作技能会说明哪些信息能验证。客户 SOP 已整理为脚本输出流程，包内不含客户的原始 PDF。
+- **script-create**: develops an ad script with a hook, spoken lines, shots, captions, CTA and, when available, researched video references.
+- **script-help**: explains the workflow and gives examples.
+
+## Install with npx
+
+Requires [Node.js](https://nodejs.org/) and access to this private repository. Authenticate Git for GitHub with an account that has been granted access, then run in your project:
+
+```bash
+npx skills add sherwynd/ad-script-tools
+```
+
+Choose the skills and your AI agent when prompted. To install both for Codex globally instead:
+
+```bash
+npx skills add sherwynd/ad-script-tools --skill '*' --agent codex --global
+```
+
+See the [skills CLI documentation](https://github.com/vercel-labs/skills) for other agents and installation options. Restart your agent if it does not immediately discover newly installed skills.
+
+## Use in Codex
+
+Type `$script-help` for a tutorial, or `$script-create` to start. For example:
+
+> $script-create Create a 30-second video ad for a free webinar for Malaysian property agents. The goal is registration. Give me spoken lines, shots, captions and a CTA.
+
+The creator can also suggest three angles first. Video research depends on accessible public sources and is labelled when it cannot be verified.
+
+## SOP and package contents
+
+The reusable workflow and available SOP summary are in `.agents/skills/script-create/SKILL.md`; usage guidance is in `.agents/skills/script-help/SKILL.md`. The original client SOP PDF is **not** included in the supplied package. Add it only if you have the source and the right to share it. No unprovided SOP details have been reconstructed.
+
+## Original launcher
+
+On macOS or Linux, run `bash start.command` from this folder. The launcher accepts `/script-help` and `/script-create`; creation requires an installed and authenticated Codex CLI.
+
+## 中文简介
+
+使用 `npx skills add sherwynd/ad-script-tools` 安装后，在 Codex 输入 `$script-help` 查看教程，或输入 `$script-create` 开始创作。原始客户 SOP PDF 不在此包内；现有流程摘要保存在技能文件中。
