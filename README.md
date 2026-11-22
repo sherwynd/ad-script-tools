@@ -31,7 +31,14 @@ The creator can also suggest three angles first. Video research depends on acces
 
 ## SOP and package contents
 
-The reusable workflow and available SOP summary are in `.agents/skills/script-create/SKILL.md`; usage guidance is in `.agents/skills/script-help/SKILL.md`. The original client SOP PDF is **not** included in the supplied package. Add it only if you have the source and the right to share it. No unprovided SOP details have been reconstructed.
+The `script-create` skill bundles Markdown guidance derived from the complete 148-page TTS 广告创意 SOP. The rules and references install together:
+
+- [Core rules and required deliverables](.agents/skills/script-create/SKILL.md) cover the workflow, current trend reporting, and PDF delivery.
+- [Brief, research and ad teardown](.agents/skills/script-create/references/01-brief-research.md) covers audience language, active ads, current social trends and the Swipe library.
+- [Angle, hook, format and script](.agents/skills/script-create/references/02-video-script.md) covers creative selection, writing and batch diversity.
+- [Review, production and learning](.agents/skills/script-create/references/03-production-and-learning.md) covers shoot handoff, supporting assets, performance and project memory.
+
+The source PDF stays local. Each reference lists source pages so the guidance can be checked against the original.
 
 ## Original launcher
 
@@ -39,4 +46,4 @@ On macOS or Linux, run `bash start.command` from this folder. The launcher accep
 
 ## 中文简介
 
-使用 `npx skills add sherwynd/ad-script-tools` 安装后，在 Codex 输入 `$script-help` 查看教程，或输入 `$script-create` 开始创作。原始客户 SOP PDF 不在此包内；现有流程摘要保存在技能文件中。
+使用 `npx skills add sherwynd/ad-script-tools` 安装后，在 Codex 输入 `$script-help` 查看教程，或输入 `$script-create` 开始创作。安装时会一并带上根据完整版 SOP 整理的规则及参考文件。每份完整脚本附研究报告与 PDF。
