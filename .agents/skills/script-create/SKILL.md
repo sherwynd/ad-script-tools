@@ -18,10 +18,10 @@ Read [Brief, research and ad teardown](references/01-brief-research.md) before d
 For a new script or material change in audience, angle, offer or creative direction, perform live research first. Track three kinds of evidence independently:
 
 1. **Audience evidence** — collect the target audience's own words about frustrations, desired outcomes, failed attempts and objections.
-2. **Paid ads** — check active ads in the relevant market, including Meta Ad Library and TikTok Creative Center where available. Gather examples in the niche and ads with a comparable funnel or CTA. For TTS paid swipe references, prioritize ads confirmed to be active for roughly two weeks or longer. Runtime is a screening signal. Conversion and spend require separate evidence.
+2. **Paid ads** — check active ads in the relevant market, including Meta Ad Library and TikTok Creative Center where available. Look both within the niche and outside it for ads with a comparable funnel or CTA. Reuse a recent market-scout recommendation and its verified evidence when the brief still fits. For TTS paid swipe references, prioritize ads confirmed to be active for roughly two weeks or longer. Runtime is a screening signal. Conversion and spend require separate evidence.
 3. **Current creative trends** — start with the last seven days and expand to 30 if needed. Check relevant social platforms, including Instagram, Facebook, TikTok/Douyin, 小红书, YouTube Shorts, Threads, X and Reddit as accessible. Search in the market's languages. Use independent dated originals to identify recurring hooks, formats, editing patterns or memes. Classify very new paid ads as early examples. Keep older references separate and expand to six months only if requested.
 
-Show the dated findings in the reply and PDF. For each source, include the platform, advertiser or creator, start or post date if available, direct URL, what was verified, and what the creative can borrow. Report platform coverage and access or evidence gaps. Never imply that a trend is cross-platform, an ad is a winner, or a video was watched without evidence. If live research is unavailable or the angle fails the evidence gate, label any full draft **provisional** and state the specific missing evidence. For a narrow text edit with unchanged direction, retain prior research with its original dates.
+In the default reply, cite the most relevant dated originals and explain what the script borrows. Use the full research report for a production handoff. For each source, include the platform, advertiser or creator, start or post date if available, direct URL, what was verified, and what the creative can borrow. Report platform coverage and access or evidence gaps. Never imply that a trend is cross-platform, an ad is a winner, or a video was watched without evidence. If live research is unavailable or the angle fails the evidence gate, label any full draft **provisional** and state the specific missing evidence. For a narrow text edit with unchanged direction, retain prior research with its original dates.
 
 ## 3. Build the creative in order
 
@@ -33,9 +33,9 @@ For concepts, show distinct angles with a first-three-second hook, format, audie
 
 For a free webinar, sell the decision to register. Offer a useful complete micro-tip or a clear insight, then leave a reason to hear the fuller method. For a direct purchase, explain the product, offer, evidence and purchase terms to the degree needed for an informed decision. Use spoken language that the target audience and speaker would naturally use. Confirm numbers, credentials, case studies and testimonials before using them. Use event details on the landing page by default. If the signup URL is missing, mark it as pending in the production notes and keep the spoken CTA usable.
 
-## 4. Deliver the script, research and PDF
+## 4. Deliver the script
 
-For every full script or full script revision, return a shareable PDF and a concise chat summary with sources and the link. Include the brief, dated research findings, key sources and limits, and for each script:
+By default, return one filmable script in chat. Lead with the opening visual, write the spoken lines to the requested runtime, and finish with one exact CTA. Keep the rationale and sources brief. If the user asks for a PDF, production pack or full SOP handoff, return a shareable PDF and a concise chat summary with sources and the link. In the production pack include the brief, dated research findings, key sources and limits, and for each script:
 
 1. 素材编号、Angle、认知层、Hook 类型、形式、排法、场景.
 2. 前 3 秒 with separate lines for 画面、声音、情绪.
